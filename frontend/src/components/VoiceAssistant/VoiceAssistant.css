@@ -1,0 +1,28 @@
+/* src/components/VoiceAssistant/VoiceAssistant.css */
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.voice-visualizer-bar {
+  animation: visualize 0.5s ease-in-out infinite alternate;
+}
+
+@keyframes visualize {
+  from {
+    height: 10px;
+  }
+  to {
+    height: 40px;
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "greetings": [
+    {
+      "keywords": [
+        "hello", "hi", "hey", "good morning", "good afternoon", "good evening",
+        "yo", "sup", "namaste", "namaskar", "how are you", "how are you doing",
+        "how are you (formal)", "how are you (informal)"
+      ],
+      "responses": [
+        "Hello! How can I help you today? 😊",
+        "Hi there! What can I do for you?",
+        "Hey! I'm Lisa, your shopping assistant. How can I help?",
+        "Namaste! I'm Lisa, your shopping assistant. How can I help you? 🙏",
+        "Hello ji! How can I help you?",
+        "Good to see you! What are you looking for today?",
+        "Oh wow! You're here! How are you? Looking to shop? 🛍️"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": 1,
+      "keywords": [
+        "who are you", "your name", "what are you", "introduce yourself",
+        "who are you (informal)", "who are you (formal)", "what's your name", "give your intro",
+        "tell me about yourself", "what do you do", "what are you"
+      ],
+      "question": "Who are you?",
+      "answer": "I'm Lisa, Trendify's AI shopping assistant! I can help you find products, track orders, and answer any shopping-related questions. Tell me, how can I help you? 🛍️"
+    },
+    {
+      "id": 2,
+      "keywords": [
+        "how to order", "place order", "ordering process", "buy product",
+        "how to place order", "how to order", "want to buy", "how to purchase",
+        "how to place an order", "how to get items", "how to take product"
+      ],
+      "question": "How do I place an order?",
+      "answer": "It's very easy! First browse products, click on the product you like, select the quantity, and press the 'Place Order' button. Payment is done via 'Cash on Delivery'. Looking for a specific product? 😊"
+    },
+    {
+      "id": 3,
+      "keywords": [
+        "delivery time", "shipping", "how long", "delivery date", "when will i receive",
+        "how many days for delivery", "how much time will it take", "when will it arrive", "when will the items reach",
+        "when will delivery happen", "how many days for delivery", "how long will I have to wait"
+      ],
+      "question": "How long does delivery take?",
+      "answer": "Our delivery usually happens within 5-7 business days. Once your order is shipped, you'll get a confirmation and tracking details via email. Have a little patience, your items will reach you soon! 📦"
+    },
+    {
+      "id": 4,
+      "keywords": [
+        "return", "refund", "exchange", "cancel order", "return policy",
+        "how to return", "money back", "cancel order", "return process",
+        "send items back", "want to exchange", "don't want the product"
+      ],
+      "question": "What is your return policy?",
+      "answer": "We offer a 30-day return policy! If you're not satisfied with the product, you can return it within 30 days and get a full refund. Just make sure the product is unused and in its original packaging. Let us know if you have any issues! 😊"
+    },
+    {
+      "id": 5,
+      "keywords": [
+        "payment", "pay", "payment method", "cash on delivery", "credit card", "debit card",
+        "how to pay", "how to make payment", "COD", "online payment",
+        "pay by card", "UPI", "phonepe", "google pay", "paytm"
+      ],
+      "question": "What payment methods do you accept?",
+      "answer": "Currently we only accept Cash on Delivery (COD). You can pay cash when your order is delivered. We'll be adding credit/debit cards and UPI (PhonePe, Google Pay, Paytm) very soon! 💳"
+    },
+    {
+      "id": 6,
+      "keywords": [
+        "contact", "support", "help", "customer service", "email", "phone",
+        "how to contact", "customer care number", "need help",
+        "want to talk", "want to complain", "complaint", "have a problem"
+      ],
+      "question": "How can I contact customer support?",
+      "answer": "You can email us at support@trendify.com or call us at +91-1234567890. Our team is available Monday to Saturday, 9 AM to 6 PM. Tell me, what's the problem? I can help too! 📞"
+    },
+    {
+      "id": 7,
+      "keywords": [
+        "price", "cost", "expensive", "cheap", "discount", "offer", "sale",
+        "price", "expensive", "cheap", "discount", "offers", "for less money",
+        "good discount", "when will the sale come", "cheap items"
+      ],
+      "question": "Do you offer any discounts?",
+      "answer": "Yes, absolutely! Check the 'Day of the Deal' section on our website — you'll find great discounts there. Seasonal sales also keep coming. Sign up for the newsletter to get exclusive offers! What are you looking for? Maybe I can help? 🎉"
+    },
+    {
+      "id": 8,
+      "keywords": [
+        "product", "category", "categories", "what do you sell", "items",
+        "what all do you sell", "what is available", "what is available with you",
+        "list of products", "what do you have", "goods"
+      ],
+      "question": "What products do you sell?",
+      "answer": "We have electronics, clothing, accessories, home decor, and much more! You can browse categories from the navigation menu. Looking for something specific? Tell me, I'll help! 🛒"
+    },
+    {
+      "id": 9,
+      "keywords": [
+        "track", "order status", "my order", "where is my order",
+        "where is my order", "I had ordered", "when will my order arrive",
+        "tracking number", "order information", "what is the status"
+      ],
+      "question": "How do I track my order?",
+      "answer": "You can track your order by going to 'My Orders' in your account. We also send an email for every status update. Tell me your Order ID, and I can help too! 📍"
+    },
+    {
+      "id": 10,
+      "keywords": [
+        "register", "sign up", "create account", "login", "account",
+        "new account", "how to sign up", "registration", "how to create account",
+        "how to create profile", "your account", "unable to login"
+      ],
+      "question": "How do I create an account?",
+      "answer": "Click the 'Register' button in the top navigation bar. Fill in your name, email, password, and address, then submit. After registration, you'll get a welcome email and you can start shopping! Let me know if you face any issues! ✨"
+    },
+    {
+      "id": 11,
+      "keywords": [
+        "thank", "thanks", "appreciate", "helpful",
+        "thank you", "thanks", "thanx", "thx", "felt good",
+        "you helped a lot", "you helped me"
+      ],
+      "question": "Thank you!",
+      "answer": "You're welcome! Enjoy shopping at Trendify! If you need any more help, feel free to ask! "
+    },
+    {
+      "id": 12,
+      "keywords": [
+        "bye", "goodbye", "see you", "later", "cya",
+        "goodbye", "see you again", "I'm leaving", "I'm leaving (female)",
+        "will talk again", "bye for now", "ta-ta"
+      ],
+      "question": "Goodbye!",
+      "answer": "Goodbye! Have a great day! And yes, do come back for new offers! 👋😊"
+    },
+    {
+      "id": 13,
+      "keywords": [
+        "quality", "is it good", "product quality", "is it original", "duplicate",
+        "good quality", "bad product", "how is the quality", "branded",
+        "genuine product", "not fake", "genuine product", "authentic"
+      ],
+      "question": "How is the product quality?",
+      "answer": "We sell only genuine and high-quality products! All products come from trusted sellers. If you have any quality-related issues, you can return them within 30 days. Don't worry about quality! 👍✨"
+    },
+    {
+      "id": 14,
+      "keywords": [
+        "size", "fit", "size chart", "which size", "big", "small",
+        "what is the size", "measurement", "how is the fit", "size guide",
+        "perfect fit", "how to know your size"
+      ],
+      "question": "How to choose the right size?",
+      "answer": "Each product description includes a size chart. Check your measurements and match them with the size chart. If you're still confused, let us know and we'll suggest! It's better to take clothes a little bigger — they'll be comfortable! 👕"
+    },
+    {
+      "id": 15,
+      "keywords": [
+        "offer", "coupon", "promo code", "voucher", "gift card",
+        "coupon code", "for free", "free", "gift", "reward",
+        "loyalty points", "referral"
+      ],
+      "question": "Do you have coupon codes?",
+      "answer": "Yes! Sometimes there are special promo codes. Subscribe to the newsletter, follow us on social media, and keep checking the 'Day of the Deal' section. New users also get a special discount on their first order! 🎫"
+    },
+    {
+      "id": 16,
+      "keywords": [
+        "warranty", "guarantee", "damage", "it broke", "it got broken",
+        "is there warranty", "how much guarantee", "replace", "repair",
+        "fix it", "defective product"
+      ],
+      "question": "What about warranty?",
+      "answer": "Electronic products come with a manufacturer's warranty. Specific warranty details for other products are mentioned on the product page. If a product arrives damaged, inform us immediately and we'll arrange a replacement! 🔧"
+    },
+    {
+      "id": 17,
+      "keywords": [
+        "gift", "packing", "gift wrap", "surprise", "birthday",
+        "want to give as gift", "want to send to someone", "will packing be good",
+        "gift packing", "anniversary", "special occasion"
+      ],
+      "question": "Do you provide gift wrapping?",
+      "answer": "Gift wrapping is not available right now, but our packaging is so good you can give it as a gift directly! We'll start gift wrapping services in the future. Shopping for someone special? 🎁"
+    },
+    {
+      "id": 18,
+      "keywords": [
+        "compare", "difference", "which one is better", "which one should I take", "suggest",
+        "recommend", "best product", "top rated", "popular",
+        "which is best", "which one", "which one"
+      ],
+      "question": "Which product is best?",
+      "answer": "What are you looking for? Tell me your budget and requirements, and I'll suggest! By the way, the highest-rated products are in the 'Trending' section. You can also decide by reading ratings and reviews! ⭐"
+    },
+    {
+      "id": 19,
+      "keywords": [
+        "address change", "wrong address", "change address", "address update",
+        "delivery address", "new address", "home address", "location change"
+      ],
+      "question": "Can I change delivery address?",
+      "answer": "Yes! You can change the address before the order is shipped. Just go to your account or contact customer support. Once the order is shipped, changing the address becomes difficult, so tell us quickly! 📍"
+    },
+    {
+      "id": 20,
+      "keywords": [
+        "time", "open", "close", "hours", "when open", "timing",
+        "until when open", "shop timing", "at night", "sunday"
+      ],
+      "question": "What are your business hours?",
+      "answer": "The website is open 24/7! You can order anytime. Customer support is available Monday to Saturday, 9 AM to 6 PM. You can even order at night — it will be processed the next day! ⏰"
+    }
+  ],
+  "fallback": [
+    "I'm not sure I understand. Could you rephrase that? 🤔",
+    "Hmm, I didn't catch that. Can you try asking in a different way?",
+    "I'm still learning! Could you ask me about orders, products, or deliveries instead?",
+    "Sorry, I don't have an answer for that. Try asking about our products, delivery, or payment options!",
+    "I didn't understand. Can you explain in a bit more detail? 🧐",
+    "Can you ask your question in a slightly different way?",
+    "I'm still learning! You can ask me about orders, products, or deliveries.",
+    "Sorry, I don't have an answer for that. Would you like to talk about something else?",
+    "Oops! I think I didn't understand. Can you explain again? 😅",
+    "Your question is interesting! By the way, would you like to ask about products or delivery?"
+  ]
+}
